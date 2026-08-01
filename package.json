@@ -1,0 +1,16 @@
+{
+  "name": "realtystack-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remote MCP connector for the RealtyStack API — U.S. real-estate data via RentCast: property records search + single-record lookup, AVM sale-value and long-term-rent estimates with comparables, and active sale/rental listings — exposed as MCP tools for Claude/ChatGPT/any MCP client. The wrapped data is queried through RealtyStack's flat /v1 JSON contract; outbound calls carry a server-side RapidAPI proxy secret so this free tier stays a discovery channel over the metered upstream.",
+  "type": "module",
+  "main": "api/mcp.js",
+  "scripts": {
+    "dev": "node local-server.js",
+    "smoke": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  }
+}

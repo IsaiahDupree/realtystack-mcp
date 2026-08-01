@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.IsaiahDupree/realtystack-mcp",
+  "description": "Remote MCP connector for U.S. real-estate data via RealtyStack (RentCast) — property records, AVM sale-value + long-term-rent estimates with comparables, and active sale/rental listings.",
+  "version": "1.0.0",
+  "websiteUrl": "https://realtystack-mcp.vercel.app",
+  "repository": {
+    "url": "https://github.com/IsaiahDupree/realtystack-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://realtystack-mcp.vercel.app/mcp"
+    }
+  ]
+}
